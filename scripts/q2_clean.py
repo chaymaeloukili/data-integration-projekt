@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pandas as pd
 
-PROJECT = Path(__file__).resolve().parent.parent.parent
+PROJECT = Path(__file__).resolve().parent.parent
 RAW = PROJECT / "data" / "raw" / "ffa"
 PROCESSED = PROJECT / "data" / "processed"
 PROCESSED.mkdir(parents=True, exist_ok=True)
