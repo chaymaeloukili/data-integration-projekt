@@ -21,6 +21,15 @@ print('Shape:', dataset.shape)  # expected: (25, 2)
 print('Missing values:')
 print(dataset.isna().sum())  # 0 = nothing missing
 
+# validation: every rule must be true, otherwise the script stops
+assert len(dataset) == 25, "expected 25 years"
+assert dataset["year"].is_unique, "a year appears twice"
+assert set(dataset["year"]) == set(range(2001, 2026)), "a year is missing"
+assert dataset["tickets_total_million"].notna().all(), "missing ticket values"
+assert (dataset["tickets_total_million"] > 0).all(), "tickets must be positive"
+assert list(dataset.columns) == ["year", "tickets_total_million"], "unexpected columns"
+print("All checks passed")
+
 # save the clean table
 dataset.to_csv(OUT_FILE, index=False)
 print('Saved to:', OUT_FILE)
