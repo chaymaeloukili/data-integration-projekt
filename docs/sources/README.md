@@ -1,8 +1,8 @@
 # Sources
 
 This page lists all checked sources for the project.
-Sources found and checked by Chaymae Loukili.
-Last update: 31.10.2026
+Sources found and checked by Chaymae Loukili. Q9 found and checked by Aqsa Shaikh.
+Last update: 13.12.2026
 
 **Checked** means: the original source was opened and the content, years, format and licence were checked.
 
@@ -18,6 +18,7 @@ Last update: 31.10.2026
 | Q6 | [Population, Germany (12411-0001)](https://genesis.destatis.de/datenbank/online/statistic/12411/table/12411-0001/search/s/Rm9ydHNjaHJlaWJ1bmclMjBkZXMlMjBCZXYlQzMlQjZsa2VydW5nc3N0YW5kZXM%3D) | Destatis (Federal Statistical Office) | 1950–2025 | CSV | dl-de/by-2-0 | checked |
 | Q7 | [Population, Germany, by sex (12411-0003)](https://genesis.destatis.de/datenbank/online/statistic/12411/table/12411-0003/search/s/Rm9ydHNjaHJlaWJ1bmclMjBkZXMlMjBCZXYlQzMlQjZsa2VydW5nc3N0YW5kZXM%3D) | Destatis | 1970–2025 | CSV | dl-de/by-2-0 | checked |
 | Q8 | [Cinemas and arthouse cinemas 2016–2025](../../data/raw/ffa/ffa_cinemas_arthouse_2016_2025.csv) | FFA, sent by email on 27.10.2026 | 2016–2025 | PowerPoint, saved as CSV | Permission from FFA | checked |
+| Q9 | [List of highest-grossing films in Germany](https://en.wikipedia.org/wiki/List_of_highest-grossing_films_in_Germany) | Wikipedia | all-time list, we use 2001–2025 | Website (HTML), scraped | CC BY-SA | checked |
 
 ## What is in each source
 
@@ -31,6 +32,7 @@ Last update: 31.10.2026
 | Q6 | Population of Germany per year (on 31 December). Needed to calculate tickets per person. |
 | Q7 | Population per year by sex. Alternative to Q6. |
 | Q8 | Number of cinemas and arthouse cinemas, tickets in all cinemas and in arthouse cinemas, per year. Same data as the chart in Q3, but as a table. |
+| Q9 | The 30 most successful films in Germany by admissions, with release year. Scraped on 2026-12-12 and summarised per release year (number of top films, their admissions over all years and titles). Context for the timeline, not admissions per year. Details:[q9_wikipedia_films.md](q9_wikipedia_films.md). |
 
 ## Limitations and possible bias
 
@@ -42,6 +44,7 @@ Last update: 31.10.2026
 | Q4, Q5 | Press texts, not data sources. The numbers should be taken from Q2 and Q3. |
 | Q6, Q7 | Until 1989 only West Germany is counted, so the numbers jump in 1990. After the census in 2011 and 2022 the numbers were recalculated, so there are breaks in 2011 and 2022. The FFA uses different population numbers than Destatis. |
 | Q8 | The number of cinemas in 2025 is not comparable with earlier years (see Q1). |
+| Q9 | Only the 30 most successful films of all time, so most years have no top film, and successful recent films (e.g. "Das Kanu des Manitu", 2025) are missing. A film counts all its admissions, also from later years. A film released in December mostly counts for the next year. The list is maintained by volunteers and may change. |
 
 ## Licences
 
@@ -57,3 +60,7 @@ How to cite:
 **Destatis (Q6, Q7):** [Data licence Germany – Attribution – Version 2.0](https://www.govdata.de/dl-de/by-2-0) (dl-de/by-2-0). This is an open licence. The data can be used and shared if the source is named.
 
 How to cite: © Statistisches Bundesamt (Destatis), 2026
+
+**Wikipedia (Q9):** Text under the [Creative Commons Attribution-ShareAlike licence](https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License) (CC BY-SA). The data can be used and shared if the source is named, and the scraped data must be shared under the same licence. The downloaded page is kept in `data/raw/wikipedia/` (team decision of 2026-12-13).
+
+How to cite: Wikipedia contributors, "List of highest-grossing films in Germany", Wikipedia, retrieved 2026-12-12, CC BY-SA
