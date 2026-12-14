@@ -8,7 +8,7 @@ from pathlib import Path
 # ==================================================
 
 # Define the repository root directory
-project_root = Path(__file__).resolve().parents[2]
+project_root = Path(__file__).resolve().parents[1]
 
 # Define input and output paths
 input_file = (
@@ -28,10 +28,11 @@ output_file = (
 
 # Load the original dataset
 df = pd.read_csv(input_file)
+print(f"Load raw data: {len(df)} rows")
 
 # Create a working copy
 df_clean = df.copy()
-
+print(f"Working copy: {len(df_clean)} rows")
 
 # --------------------------------------------------
 # STEP 1: CREATE WORKING COPY
@@ -174,6 +175,7 @@ columns_to_remove = [
 
 # Remove irrelevant columns from the working copy
 df_clean = df_clean.drop(columns=columns_to_remove)
+print(f"Feature selection: {len(df_clean)} rows")
 
 print("\nRemaining columns:")
 print(df_clean.columns.tolist())
@@ -184,6 +186,40 @@ print(df.shape)
 print("\nPrepared dataset shape:")
 print(df_clean.shape)
 
+# --------------------------------------------------
+# VALIDATION RULES
+# --------------------------------------------------
+
+def validate_dataset(dataset):
+
+    assert dataset["year"].is_unique, "Duplicate years found"
+
+    assert len(dataset) == 5, "Expected exactly 5 rows"
+
+    assert set(dataset["year"]) == set(range(2021, 2026)), \
+        "Missing or unexpected years"
+
+    assert dataset.notna().all().all(), "Missing values found"
+
+    assert not dataset.duplicated().any(), "Duplicate rows found"
+
+    assert (dataset["tickets"] > 0).all(), \
+        "Ticket numbers must be positive"
+
+    assert (dataset["avg_ticket_price_eur"] > 0).all(), \
+        "Ticket prices must be positive"
+
+    calculated_price = dataset["revenue_eur"] / dataset["tickets"]
+
+    assert (
+        calculated_price - dataset["avg_ticket_price_eur"]
+    ).abs().le(0.02).all(), "Inconsistent ticket price and revenue"
+
+    print("All checks passed")
+
+
+validate_dataset(df_clean)
+print(f"After validation: {len(df_clean)} rows")
 
 # --------------------------------------------------
 # STEP 7: EXPORT PROCESSED DATASET
@@ -193,6 +229,7 @@ print("\n--- EXPORT PROCESSED DATASET ---")
 
 # Save the prepared dataset as a new CSV file
 df_clean.to_csv(output_file, index=False)
+print(f"Export: {len(df_clean)} rows")
 
 print(f"Processed dataset saved as: {output_file}")
 print(f"Final dataset shape: {df_clean.shape}")
@@ -223,3 +260,18 @@ print(df_exported.to_string(index=False))
 # --------------------------------------------------
 
 print("\n--- DATA CLEANING COMPLETED ---")
+
+# --------------------------------------------------
+# CLEANING LOG
+# --------------------------------------------------
+
+print("\n--- CLEANING LOG ---")
+
+print(f"Raw dataset: {len(df)} rows, {len(df.columns)} columns")
+print(f"Working copy: {len(df)} rows")
+print(f"Missing values check: {missing_values} missing values")
+print(f"Duplicate check: {duplicate_rows} duplicate rows")
+print(f"Feature selection: {len(df_clean)} rows")
+print(f"Final dataset: {len(df_clean)} rows, {len(df_clean.columns)} columns")
+print(f"Rows removed: {len(df) - len(df_clean)}")
+print(f"Columns removed: {len(df.columns) - len(df_clean.columns)}")
