@@ -54,6 +54,7 @@ When we use market shares or ticket numbers to describe a change, compare each o
 ## Price: FFA value and approximation
 
 - `price_eur_ffa` is the official average ticket price from the FFA booklets (nominal, gross). It is filled for all 25 price rows and was checked on 2026-12-12. Use this value for statements about the price. The reasons in `possible_reason` also refer to it.
+- In the price rows `price_eur_ffa` repeats `value` on purpose: `value` is the column to plot, `price_eur_ffa` stays next to `price_eur_approx` and `price_ffa_source` so that the FFA price, our approximation and the source can be compared in one place.
 - `price_eur_approx` = cinema revenue (Q2, `cinema_million_eur`) divided by tickets (Q3). It exists for 2003–2025 only, is nominal (not adjusted for inflation) and only an approximation. It can differ by a few cents from the FFA value (2010: 7.27 vs. our 7.16; 2018: 8.54 vs. 8.47) because Q2 and the FFA count revenue slightly differently.
 - **2007:** the FFA revised its 2007 figures. The booklet 2007 says 6.12 € (revenue 767.9 million €). The booklets 2008, 2009 and 2010 say 6.04 € (revenue 757.9 million €). We use the newer value, 6.04 € (checked in Das Kinojahr 2009, p. 1 and Das Kinojahr 2010, p. 3). Consequence: 2007 is +1.3 % against 2006 (5.96 €), and 2008 (6.14 €) is +1.7 % against 2007.
 - `value` of the price rows is the FFA price, because it is the official figure and the reasons refer to it. `change_vs_previous_year` is calculated from the FFA prices. Our approximation only shows that the two values are close.
