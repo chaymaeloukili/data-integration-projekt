@@ -28,6 +28,7 @@ Main time series of the project: cinema tickets in Germany per year, 2001–2025
 | 1 | `01_explore.ipynb` | Looked at the raw data: columns, years, values; wrote first observations and questions for the analysis | done |
 | 2 | `02_clean.ipynb` | Removed 4 columns that are not needed, checked for missing values, saved the clean table | done |
 | 2 | [`scripts/q3_clean.py`](../../scripts/q3_clean.py) | Same cleaning steps as a script. Run from the main folder: `python scripts/q3_clean.py` | done |
+| 3 | [`scripts/q3_clean.py`](../../scripts/q3_clean.py) | Added 6 validation rules (assert) before saving: 25 years, year unique, years 2001–2025 complete, no missing tickets, tickets positive, expected columns. The script stops if a rule fails ([PR #23](https://github.com/chaymaeloukili/data-integration-projekt/pull/23)) | done |
 
 ## Known issues
 
