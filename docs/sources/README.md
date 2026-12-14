@@ -32,7 +32,7 @@ Last update: 13.12.2026
 | Q6 | Population of Germany per year (on 31 December). Needed to calculate tickets per person. |
 | Q7 | Population per year by sex. Alternative to Q6. |
 | Q8 | Number of cinemas and arthouse cinemas, tickets in all cinemas and in arthouse cinemas, per year. Same data as the chart in Q3, but as a table. |
-| Q9 | The 30 most successful films in Germany by admissions, with release year. Scraped on 2026-12-12 and summarised per year (number of top films, their admissions and titles). Supporting source for the timeline: big hits may explain peaks in ticket sales. Details: [q9_wikipedia_films.md](q9_wikipedia_films.md). |
+| Q9 | The 30 most successful films in Germany by admissions, with release year. Scraped on 2026-12-12 and summarised per release year (number of top films, their admissions over all years and titles). Context for the timeline, not admissions per year. Details:[q9_wikipedia_films.md](q9_wikipedia_films.md). |
 
 ## Limitations and possible bias
 
