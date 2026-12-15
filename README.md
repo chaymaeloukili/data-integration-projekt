@@ -34,6 +34,198 @@ We look at how cinema visits in Germany have changed since 2001: the rise of str
 The FFA allowed us to use and publish their numbers with the source ([permission](docs/sources/ffa_permission.md)). The FFA PDFs are not uploaded.
 All sources, limitations and possible bias: [docs/sources](docs/sources/README.md)
 
+## Dataset Preparation and Documentation
+
+The following sections describe the origin, reproduction,
+cleaning steps and limitations of each prepared dataset.
+
+The combined data dictionary is available here:
+[Data Dictionary](docs/data_dictionary.md).
+
+### Q1 – FFA Cinema Key Figures
+
+- **Source:** [FFA – Das Kinojahr](https://www.ffa.de/broschueren.html)
+- **Licence:** Permission from the FFA.
+- **Period:** 2021–2025.
+- **Rebuild:** `python scripts/q1_clean.py`
+- **Output:** `data/processed/q1_ffa_kinojahr_key_figures_2021_2025_clean.csv`
+
+**Cleaning steps:**
+
+- Checked missing values, duplicates and data types.
+- Removed seven columns not required for the analysis.
+- Reduced the dataset from 15 to 8 columns.
+- Preserved all five yearly records.
+- Added eight assert validation rules.
+- Tested duplicate year detection in a notebook.
+- Checked consistency between revenue, tickets and ticket prices.
+
+**Known problems:**
+
+- The original values come from PDF reports.
+- Average ticket prices are rounded.
+- The definition of cinemas changed in 2025.
+- FFA population values differ from Destatis values.
+
+**Data dictionary:** [Q1 Data Dictionary](docs/q1_data_dictionary.md)
+
+### Q2 – FFA Cinema Visitors
+
+- **Source:** FFA, Kinobesucher*innen 2025.
+- **Licence:** Permission from the FFA.
+- **Period:** 2003–2025.
+- **Rebuild:** `python scripts/q2_clean.py`
+- **Output:** `data/processed/q2_ffa_visitors_clean.csv`
+
+**Cleaning steps:**
+
+- Combined yearly spending and cinema visitor data.
+- Removed redundant metadata columns.
+- Renamed the panel ticket column.
+- Added a column describing the survey population.
+- Preserved missing historical values.
+- Retained all 23 yearly records.
+- Created a dataset with 24 columns.
+- Added six validation rules.
+
+**Known problems:**
+
+- Values are estimates based on a panel survey.
+- Survey coverage changed in 2019.
+- Some indicators are only available from 2015 or 2021.
+- Missing values do not mean zero.
+- Age percentages may differ slightly from 100% due to rounding.
+
+**Data dictionary:** [Combined Data Dictionary](docs/data_dictionary.md)
+
+### Q3 – FFA Cinema Tickets
+
+- **Source:** FFA, Vom Film zum Kinoerlebnis (2026).
+- **Licence:** Permission from the FFA.
+- **Period:** 2001–2025.
+- **Rebuild:** `python scripts/q3_clean.py`
+- **Output:** `data/processed/q3_ffa_tickets.csv`
+
+**Cleaning steps:**
+
+- Removed four unnecessary columns.
+- Retained year and official ticket numbers.
+- Produced a dataset with 25 rows and 2 columns.
+- Checked missing values and unique years.
+- Added six assert validation rules.
+- All validation rules passed.
+
+**Known problems:**
+
+- Ticket values are rounded to 0.1 million.
+- The definition of arthouse cinemas changed in 2009.
+- Arthouse cinema variables were therefore excluded.
+
+**Data dictionary:** [Combined Data Dictionary](docs/data_dictionary.md)
+
+### Q6 – Destatis Population
+
+- **Source:** [Destatis – GENESIS-Online, table 12411-0001](https://genesis.destatis.de/datenbank/online/statistic/12411/table/12411-0001)
+- **Licence:** [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0).
+- **Citation:** © Statistisches Bundesamt (Destatis), 2026.
+- **Period:** 2001–2025.
+- **Rebuild:** `python scripts/q6_clean.py`
+- **Output:** `data/processed/q6_destatis_population.csv`
+
+**Cleaning steps:**
+
+- Read the CSV using the correct encoding and separator.
+- Excluded metadata and header/footer information.
+- Converted dates into calendar years.
+- Filtered the original period of 1950–2025
+  to the research period of 2001–2025.
+- Retained year and population.
+- Produced 25 yearly records and 2 columns.
+- Added four validation rules.
+
+**Known problems:**
+
+- Census corrections cause breaks in 2011 and 2022.
+- Destatis and FFA population figures differ.
+- Use Destatis population for tickets per capita.
+
+**Data dictionary:** [Combined Data Dictionary](docs/data_dictionary.md)
+
+### Q9 – Wikipedia Top Films
+
+- **Source:** [List of highest-grossing films in Germany](https://en.wikipedia.org/wiki/List_of_highest-grossing_films_in_Germany)
+- **Licence:** CC BY-SA.
+- **Retrieval date:** 12.12.2026.
+- **Period:** 2001–2025.
+- **Rebuild:** Run `notebooks/q9_wikipedia_films/q9_scrape.ipynb`
+  from top to bottom using the saved HTML file.
+- **Output:** `data/processed/q9_wikipedia_top_films_clean.csv`
+
+**Cleaning steps:**
+
+- Extracted the all-time top 30 films.
+- Removed 18 films released before 2001.
+- Converted rank and admissions into integer values.
+- Aggregated the remaining 12 films by release year.
+- Produced 25 yearly records and 4 columns.
+- Added eleven assert validation rules.
+
+**Known problems:**
+
+- The dataset only includes the all-time top 30 films.
+- Admissions are assigned to the release year,
+  although they may occur over several years.
+- The list provides context, not annual ticket sales.
+- Wikipedia content may change over time.
+
+**Data dictionary:** [Combined Data Dictionary](docs/data_dictionary.md)
+
+### Timeline and FFA Ticket Prices
+
+- **Sources:** FFA reports and documented external sources.
+- **Licence:** FFA permission and individual external
+  source conditions.
+- **Period:** 2001–2025.
+- **Files:**
+  - `data/processed/timeline_context.csv`
+  - `data/processed/price_ffa.csv`
+- **Join example:** `python docs/sources/timeline/join_example.py`
+
+**Preparation steps:**
+
+- Collected 50 yearly FFA reasons and 68 external events.
+- Stored all 118 clues in a separate context table.
+- Stored average ticket prices in a separate yearly table.
+- Documented source references and verification notes.
+- Separated contextual events from the original ticket data.
+
+**Known problems:**
+
+- Multiple events may occur in the same year.
+- Context must be aggregated before a yearly join.
+- Temporal connections do not necessarily prove causality.
+- Some fields are intentionally empty.
+
+**Data dictionary:** [Combined Data Dictionary](docs/data_dictionary.md)
+
+**Detailed documentation:** [Timeline README](docs/sources/timeline/README.md)
+
+## Data Validation
+
+The project currently contains 35 reported assert rules:
+
+- Q1: 8 rules
+- Q2: 6 rules
+- Q3: 6 rules
+- Q6: 4 rules
+- Q9: 11 rules
+
+Validation includes checks for unique years, missing
+values, expected dataset structure, positive values
+and consistency between related columns.
+
+Timeline-specific checks are not included in this count.
+
 ## Plan
 
 | Until | Step | Milestone |
