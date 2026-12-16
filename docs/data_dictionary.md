@@ -60,7 +60,7 @@ The common integration key is `year`.
 | Q6 | population | int | Persons | German population on 31 December |
 | Q9 | year | int | Year | Release year |
 | Q9 | top_films_released | int | Films | Number of all-time top 30 films released in this year |
-| Q9 | alltime_films_admissions_of_top_films | int | Admissions | All-time admissions assigned to the release year |
+| Q9 | alltime_admissions_of_top_films | int | Admissions | All-time admissions assigned to the release year |
 | Q9 | top_films_titles | text | – | Film titles separated by semicolons |
 | Timeline | year | int | Year | Calendar year |
 | Timeline | metric | text | – | Metric affected by the clue |
