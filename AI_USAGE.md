@@ -12,6 +12,16 @@ AI tools were used as support in this project. The topic, the research, the choi
 | 31.10.2026 | Claude Opus 5.5 (Anthropic) | Summarised the FFA reply, wrote the English README texts, copied the numbers from the FFA PDFs and PowerPoint into CSV files | Got permission and data from the FFA, planned the repository structure (raw/processed data, team folders), decided what may be uploaded, created the folders, checked and uploaded all files |
 | 16.11.2026 | Claude Opus 5.5 | Explained what `df` means and how to write the relative file path; corrected spelling in my notebook | Wrote all code in the explore notebook myself; explored the data, wrote all observations, questions and ideas for the analysis and hypotheses myself |
 | 16.11.2026 | Claude Opus 5.5 | Explained errors (missing save step, file paths), sorted my notebook cells, corrected spelling, showed how to turn my notebook code into a script (path with ROOT, print statements) and wrote the Q3 README | Wrote the cleaning code myself, decided which columns to remove, built the script from my own notebook code |
+| 08.11.2026 | Claude Opus 5.5 | Translated my research question and sub-questions into English and put them into a table for the README | Formulated the research question and sub-questions myself, chose the sources for each sub-question, updated the README |
+| 12.–14.11.2026 | Claude Opus 5.5 | Put my notes on the team rules and the meeting into a clear structure and translated them into English | Wrote the team rules and the meeting notes myself, organised the meeting and the task split |
+| 22.11.2026 | Claude Opus 5.5 | Summarised my notes on the sources into an overview with cleaning tasks per source | Checked all sources myself, decided which sources we use and which cleaning steps are needed |
+| 24.11.2026 | Claude Opus 5.5 | Explained AGENTS.md and the Git steps (issue, branch, pull request) | Wrote AGENTS.md with the team, opened issue #15 and the pull request, added Aqsa's data section |
+| 26.11.2026 | Claude Opus 5.5 | Explained how to add all changes with git add -A | Reorganised the cleaning folder myself and committed it |
+| 11.12.2026 | Claude Opus 5.5 | Summarised the lab tasks and lecture slides for milestone 2 and the World Café | Read the labs and slides, planned the next steps and the task split for the team myself |
+| 13.12.2026 | Claude Opus 5.5 | Suggested assert rules for q3_clean.py and explained the Git steps | Added the rules, ran and tested the script, opened issue #22 and PR #23, updated the Q3 README myself |
+| 13.–16.12.2026 | Claude Opus 5.5 | Put my plan into a PDF, a meeting agenda and a checklist with a timeline | Decided all tasks, deadlines, meetings and the task split myself, organised the team |
+| 14.–16.12.2026 | Claude Opus 5.5 | Ran the scripts of the open pull requests on a copy and counted files, rows and assert rules | Reviewed PR #28, #33 and #35 myself, wrote the review comments, asked the team for missing parts |
+| 16.12.2026 | Claude Opus 5.5 | Gave example code for joining Q3 and Q6 and for the chart of UF 1 | Ran and checked every cell and number myself, chose the result sentence and the hypothesis |
 
 ## Ülkü Arslan
 
