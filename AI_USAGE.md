@@ -20,6 +20,9 @@ AI tools were used as support in this project. The topic, the research, the choi
 | 14.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Explained the weekly tasks and suggested corrections for the Q1 script, including the repository path, eight assert rules and cleaning logs. | Applied the suggested changes in VS Code, ran the script in Anaconda Prompt and checked the validation results and exported dataset. |
 | 14.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Generated a notebook example to test duplicate years and drafted the Q1 data dictionary based on the actual script output. | Created and saved the notebook, executed the validation test and added the data dictionary to the repository. |
 | 14.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Explained Git commands, branch management, Python environment errors and the project workflow. | Executed the Git commands, created the branch and tested the Python script locally. |
+| 15.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Suggested Git commands for removing the duplicate Q1 script and relocating the validation notebook. Provided an updated dataset path. | Removed the obsolete script, relocated the notebook, executed the test and checked the results. |
+| 15.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Combined the data dictionaries provided by the team and drafted the dataset documentation for the main README. Compared the documented column names with the actual CSV headers. | Collected the information from the team, inspected the repository files and scripts, reviewed the documentation and added it to the repository. |
+| 16.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Helped verify the updated validation rule count, revise the Q6 documentation and prepare Pitch B. | Counted the assert statements, inspected the updated Q6 script and updated the README and data dictionary. |
 
 ## Hafssa Zainou
 
