@@ -21,6 +21,7 @@ AI tools were used as support in this project. The topic, the research, the choi
 | 14.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Generated a notebook example to test duplicate years and drafted the Q1 data dictionary based on the actual script output. | Created and saved the notebook, executed the validation test and added the data dictionary to the repository. |
 | 14.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Explained Git commands, branch management, Python environment errors and the project workflow. | Executed the Git commands, created the branch and tested the Python script locally. |
 | 16.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Generated Python code for merging Q1 and Q2, validating the joined dataset, analysing age groups and ticket prices, creating diagrams and interpreting the results. | Created the notebook, executed the code, checked the join results, reviewed the diagrams and added the interpretation to the notebook. |
+| 16.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Assisted with peer review of UF1 and improved the UF3 analysis using groupby, pivot_table and chart adjustments. | Reviewed the UF1 notebook, modified the UF3 code, executed the notebook and checked the results and visualisations. |
 
 ## Hafssa Zainou
 
