@@ -2,7 +2,7 @@
 
 Group project for the module DIS 3.3 Data Integration (Timo Breuer), TH Köln, winter semester 2026/27.
 
-> **Status:** Work in progress. The base datasets are being explored and cleaned.
+> **Status:** Work in progress – Milestone 2. Base datasets have been explored, cleaned and validated. Dataset integration, profiling and research question analyses are in progress.
 
 ## Topic
 
@@ -39,8 +39,12 @@ All sources, limitations and possible bias: [docs/sources](docs/sources/README.m
 The following sections describe the origin, reproduction,
 cleaning steps and limitations of each prepared dataset.
 
-The combined data dictionary is available here:
-[Data Dictionary](docs/data_dictionary.md).
+## Data Dictionaries
+
+- [Combined Data Dictionary](docs/data_dictionary.md)
+- [Q1 – FFA Cinema Key Figures](docs/q1_data_dictionary.md)
+- [Q6 – Destatis Population](docs/q6_data_dictionary.md)
+- [Timeline Data Dictionary](docs/timeline_data_dictionary.md)
 
 ### Q1 – FFA Cinema Key Figures
 
@@ -212,19 +216,22 @@ The combined data dictionary is available here:
 
 ## Data Validation
 
-The project currently contains 40 reported assert rules:
+The project currently contains 40 reported validation rules across its cleaning scripts and Wikipedia notebook.
 
-- Q1: 8 rules
-- Q2: 6 rules
-- Q3: 6 rules
-- Q6: 9 rules
-- Q9: 11 rules
+| Dataset | Validation rules |
+|---|---:|
+| Q1 – FFA Cinema Key Figures | 8 |
+| Q2 – FFA Cinema Visitors | 6 |
+| Q3 – FFA Cinema Tickets | 6 |
+| Q6 – Destatis Population | 9 |
+| Q9 – Wikipedia Top Films | 11 |
+| **Subtotal** | **40** |
+| Timeline – Context Data | 14 |
+| **Total** | **54** |
 
-Validation includes checks for unique years, missing
-values, expected dataset structure, positive values
-and consistency between related columns.
+The timeline validation script contains 14 additional rules to detect inconsistencies and potential data entry errors in the manually compiled context dataset.
 
-Timeline-specific checks are not included in this count.
+Validation includes checks for unique years, missing values, expected columns, complete time periods, plausible numerical values and consistency between related variables.
 
 ## Plan
 
@@ -263,7 +270,15 @@ We document every use of AI tools in [AI_USAGE.md](AI_USAGE.md).
 
 ## How to get the data
 
-The raw data is not in this repository. The FFA reports are PDFs from [ffa.de](https://www.ffa.de/broschueren.html), and the population data is a CSV from [GENESIS-Online](https://genesis.destatis.de) (table 12411-0001). Download dates and details are in `docs/sources/`.
+The raw datasets are stored in `data/raw/` to ensure reproducibility and transparency.
+
+The FFA granted permission to use, combine and publish its numerical data with proper source attribution on 27 October 2026.
+
+Original FFA publications (PDFs, PowerPoint files and film photographs) are not included in this repository.
+
+The FFA reports are available from [ffa.de](https://www.ffa.de/broschueren.html), and the population data comes from [GENESIS-Online](https://genesis.destatis.de) (table 12411-0001).
+
+See [FFA permission](docs/sources/ffa_permission.md) and [Source Overview](docs/sources/README.md) for permissions, download dates and further details.
 
 ## Team rules
 
