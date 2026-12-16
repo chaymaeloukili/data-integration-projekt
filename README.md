@@ -141,7 +141,7 @@ The combined data dictionary is available here:
   to the research period of 2001–2025.
 - Retained year and population.
 - Produced 25 yearly records and 2 columns.
-- Added four validation rules.
+- Added nine validation rules.
 
 **Known problems:**
 
@@ -212,12 +212,12 @@ The combined data dictionary is available here:
 
 ## Data Validation
 
-The project currently contains 35 reported assert rules:
+The project currently contains 40 reported assert rules:
 
 - Q1: 8 rules
 - Q2: 6 rules
 - Q3: 6 rules
-- Q6: 4 rules
+- Q6: 9 rules
 - Q9: 11 rules
 
 Validation includes checks for unique years, missing

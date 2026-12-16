@@ -125,8 +125,17 @@ Detailed documentation:
 - Converted dates into integer calendar years.
 - Renamed `population_raw` to `population`.
 - Removed unnecessary date and status columns.
-- Four validation rules check the row count,
-  unique years, missing values and the 2025 population.
+ - Nine assert validation rules:
+  - Expected column names.
+  - Exactly 25 yearly records.
+  - Unique years.
+  - Complete period from 2001 to 2025.
+  - No missing population values.
+  - Integer population values.
+  - Population between 75 and 90 million.
+  - Annual population changes below 3%.
+  - Correct population value for 2025.
+- Cleaning logs document the number of rows after each preparation step.
 - The validation requires zero missing values.
 
 ### Q9 – Wikipedia Top Films
@@ -166,11 +175,11 @@ Detailed documentation:
 | Q1 | 8 |
 | Q2 | 6 |
 | Q3 | 6 |
-| Q6 | 4 |
+| Q6 | 9 |
 | Q9 | 11 |
-| Total reported rules | 35 |
+| Total reported rules | 40 |
 
-The total includes 24 rules in the cleaning scripts
+The total includes 29 rules in the cleaning scripts
 and 11 rules in the Wikipedia notebook.
 Timeline-specific validation rules are not included.
 
