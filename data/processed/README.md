@@ -11,5 +11,6 @@ Cleaned data, created from `data/raw/` with the scripts in [`scripts/`](../../sc
 | `q9_wikipedia_top_films_clean.csv` | 25 × 4 | 2001–2025 | `notebooks/q9_wikipedia_films/q9_scrape.ipynb` | [all sources](../../docs/data_dictionary.md) |
 | `timeline_context.csv` | 118 × 12 | 2001–2025 | collected by hand from the FFA booklets and other sources, checked by `scripts/timeline_check.py` | [timeline](../../docs/timeline_data_dictionary.md) |
 | `price_ffa.csv` | 25 × 3 | 2001–2025 | collected by hand from the FFA booklets, checked by `scripts/timeline_check.py` | [timeline](../../docs/timeline_data_dictionary.md) |
+| `combined_dataset.csv` | 25 × 12 | 2001–2025 | `scripts/combined_dataset.py`, shown step by step in `notebooks/combined/combined_dataset.ipynb` | [all sources](../../docs/data_dictionary.md) |
 
-The combined dataset (all sources joined on `year`) will also be saved here (in progress, see [`notebooks/combined/`](../../notebooks/combined/README.md)).
+`combined_dataset.csv` is the combined dataset: Q3, Q6, the FFA price and the timeline joined on `year`, one row per year. Q1, Q2 and Q9 follow after the World Café. Details: [`notebooks/combined/`](../../notebooks/combined/README.md).
