@@ -22,6 +22,10 @@ AI tools were used as support in this project. The topic, the research, the choi
 | 13.–16.12.2026 | Claude Opus 5.5 | Put my plan into a PDF, a meeting agenda and a checklist with a timeline | Decided all tasks, deadlines, meetings and the task split myself, organised the team |
 | 14.–16.12.2026 | Claude Opus 5.5 | Ran the scripts of the open pull requests on a copy and counted files, rows and assert rules | Reviewed PR #28, #33 and #35 myself, wrote the review comments, asked the team for missing parts |
 | 16.12.2026 | Claude Opus 5.5 | Gave example code for joining Q3 and Q6 and for the chart of UF 1 | Ran and checked every cell and number myself, chose the result sentence and the hypothesis |
+| 16.12.2026 | Claude Opus 5.5 | Explained the steps for the Q3 cleaning log, the column rule and the failing rule test; drafted the Q3 README update | Ran the script and the notebook, opened issue #40 and PR #41, reviewed #43 and #44, merged #33, #35 and #44 myself |
+| 17.12.2026 | Claude Opus 5.5 | Checked which READMEs and indexes were missing or wrong, drafted the README texts, the contributing guide and the pull request template | Decided what to change, made all changes, ran and checked everything, opened issue #54 and PR #55 myself |
+| 17.12.2026 | Claude Opus 5.5 | Suggested the checks for check_outputs.py and the steps for build_dataset.py, drafted requirements.txt and .gitignore, tested them on a copy, showed how to solve the merge conflict in #59 | Wrote and ran the scripts, tested that a wrong value and a missing script make them stop, opened issues #56, #58, #61 and PRs #57, #59, #62, solved the conflict myself |
+| 17.12.2026 | Claude Opus 5.5 | Checked the World Café pitches against the repository and made a guide with all five pitches, counted the lines per person, drafted CONTRIBUTIONS.md from the Git history, planned the Q9 join with 4 rules and the doc changes and tested them on a copy | Wrote pitch A, collected the pitches, decided what goes into the guide and CONTRIBUTIONS.md, made the Q9 join and the doc changes, ran the error test, reviewed and merged #43, #53, #63, #65 and #68 myself |
 
 ## Ülkü Arslan
 
