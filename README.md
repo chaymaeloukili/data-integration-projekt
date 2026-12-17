@@ -272,6 +272,7 @@ Validation includes checks for unique years, missing values, expected columns, c
 ## Use of AI
 
 We document every use of AI tools in [AI_USAGE.md](AI_USAGE.md).
+Who did what is listed in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
 
 ## How to get the data
 
