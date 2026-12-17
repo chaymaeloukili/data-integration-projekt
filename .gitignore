@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Large Kaggle files: download them yourself, see data/raw/kaggle/README.md
+data/raw/kaggle/*
+!data/raw/kaggle/README.md
