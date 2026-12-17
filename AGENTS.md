@@ -68,7 +68,7 @@ Raw data lives in `data/raw/<source>/`, cleaned data in `data/processed/`. Every
 **Destatis files**
  
 - Separator `;`, encoding **UTF-8 with BOM** (read with `encoding="utf-8-sig"`).
-- The first lines are a title, the last lines are notes. Read only the rows that start with a date such as `31.12.2023` (see `scripts/q6_destatis_population/`).
+- The first lines are a title, the last lines are notes. Read only the rows that start with a date such as `31.12.2023` (see `scripts/q6_clean.py`).
 - Columns are German: `Anzahl` = number, `Insgesamt` = total, `männlich`/`weiblich` = male/female. `e` = final value, not a number.
 - **Breaks:** until 1989 only West Germany (jump in 1990); new census bases from 2011 and from 2022.
  
