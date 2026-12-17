@@ -8,6 +8,24 @@ Details are in the pull requests and in the Git history.
 
 | # | What | Where |
 |---|---|---|
+| 1 | Researched additional film datasets and checked their suitability and licensing conditions | Source research, group discussions |
+| 2 | Explored Q1 cinema key figures and checked missing values, duplicates, data types and numerical consistency | notebooks/q1_ffa_kinojahr/q1_exploration.py |
+| 3 | Cleaned Q1 and reduced the dataset from 15 to 8 columns while preserving all 5 yearly records | scripts/q1_clean.py |
+| 4 | Fixed the Q1 script path, added 8 validation rules and documented the cleaning steps | #27, #28 |
+| 5 | Tested duplicate year detection by intentionally breaking a validation rule | notebooks/q1_ffa_kinojahr/q1_validation_test.ipynb, #28 |
+| 6 | Created the Q1 data dictionary with column descriptions, data types, units and limitations | docs/q1_data_dictionary.md, #28 |
+| 7 | Reviewed the Q3 validation code and README and tested the cleaning script | #23, #26 |
+| 8 | Removed the obsolete Q1 cleaning script and relocated and retested the validation notebook | #33 |
+| 9 | Collected the team's data dictionary information and created the combined data dictionary | docs/data_dictionary.md, #35 |
+| 10 | Extended the main README with data sources, reproduction instructions, cleaning steps, validation rules and known limitations | README.md, #35 |
+| 11 | Combined Q1 and Q2 for sub-question 3 and validated the join | notebooks/combined/uf3_age_ticket_prices.ipynb, #43 |
+| 12 | Analysed cinema ticket shares by age group, average age and ticket prices, including groupby and pivot tables | #43 |
+| 13 | Created and exported UF3 visualisations and documented the findings and limitations | notebooks/combined/uf3_age_ticket_prices.png, #43 |
+| 14 | Reviewed the UF1 analysis and visualisation | #39 |
+| 15 | Updated the main README and completed the Q1 folder documentation | #53 |
+| 16 | Prepared the World Café pitch on data cleaning and validation | Shared Google Drive |
+| 17 | Reviewed the project contributions document | #66 |
+| 18 | Resolved the AI_USAGE.md merge conflict in the UF3 branch | #43 |
 
 ## Hafssa Zainou
 
