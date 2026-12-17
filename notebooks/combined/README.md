@@ -7,7 +7,7 @@ This folder brings the cleaned sources together. Every cleaned file has one row 
 | Step | What happens | Who | Status |
 |---|---|---|---|
 | 3 · Combine | Join the cleaned files on `year` with `merge(..., validate="one_to_one", indicator=True)`, check the match rate and save the combined dataset to `data/processed/` | Hafssa | done (#60) |
-| 3 · Profile | Describe the combined dataset: what one row is, rows × columns, years, data types, missing values per column and why, `describe()` | Aqsa | in progress |
+| 3 · Profile | Describe the combined dataset: what one row is, rows × columns, years, data types, missing values per column and why, `describe()` | Aqsa | done (#60) |
 | 4 · Sub-questions | One notebook per sub-question: table with `groupby()` or `pivot_table()`, one sentence with a number, one chart | everyone | UF 1 and UF 3 in review |
 
 ## Input
