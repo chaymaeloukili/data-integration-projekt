@@ -30,6 +30,7 @@ We look at how cinema visits in Germany have changed since 2001: the rise of str
 | Q6 | Population, Germany (12411-0001) | Destatis | 1950–2025 | dl-de/by-2-0 |
 | – | Letterboxd Movie Rating | Kaggle | until approx. 2021 | CC BY 4.0 |
 | – | Timeline of events | various | 2001–2025 | see sources |
+| Q9 | List of highest-grossing films in Germany | Wikipedia | 2001–2025 | CC BY-SA |
 
 The FFA allowed us to use and publish their numbers with the source ([permission](docs/sources/ffa_permission.md)). The FFA PDFs are not uploaded.
 All sources, limitations and possible bias: [docs/sources](docs/sources/README.md)
@@ -279,6 +280,7 @@ Original FFA publications (PDFs, PowerPoint files and film photographs) are not 
 The FFA reports are available from [ffa.de](https://www.ffa.de/broschueren.html), and the population data comes from [GENESIS-Online](https://genesis.destatis.de) (table 12411-0001).
 
 See [FFA permission](docs/sources/ffa_permission.md) and [Source Overview](docs/sources/README.md) for permissions, download dates and further details.
+The Wikipedia page "List of highest-grossing films in Germany" is stored in `data/raw/wikipedia/`. The Q9 dataset can be reproduced by running `notebooks/q9_wikipedia_films/q9_scrape.ipynb` using the saved HTML file.
 
 ## Team rules
 
