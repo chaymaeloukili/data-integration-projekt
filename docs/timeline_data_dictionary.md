@@ -45,7 +45,7 @@ Granularity: One row per year
 - link_type: 36 stated_by_source, 31 observation, 42 hypothesis, 7 background, 2 none
 - Removed rows: 0 (all 50 FFA reasons and 68 events from the first version are kept)
 - Validation rules: 14 in `scripts/timeline_check.py` (columns, all 25 years, allowed values for metric, entry_type, source_type and link_type, no missing values in required columns, no duplicate rows, exactly one yearly_reason per year and metric, citation for every yearly_reason; price: columns, 25 years, no missing values, range 5–12 EUR)
-- All validation rules passed. `notebooks/timeline/check.ipynb` shows that a rule fails when one FFA reason is added twice.
+- All validation rules passed. `notebooks/timeline/timeline_checks.ipynb` shows that a rule fails when one FFA reason is added twice.
 - All FFA numbers and quotations were checked against the booklets; verbatim quotations are in `verification_log.md`.
 
 ## Known Limitations
