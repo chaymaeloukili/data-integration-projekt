@@ -15,4 +15,4 @@ Run every script from the main folder of the repository, for example `python scr
 
 Every rule is an `assert`: if a rule fails, the script stops with a message.
 
-**Run everything:** `python scripts/build_dataset.py` rebuilds `data/processed/` from `data/raw/`. Next steps: the join (`combine_dataset.py`) and `check_outputs.py` will be added as the last steps of the pipeline.
+**Run everything:** `python scripts/build_dataset.py` rebuilds `data/processed/` from `data/raw/`. Next steps: the join (`combined_dataset.py`) and `check_outputs.py` will be added as the last steps of the pipeline.
