@@ -2,7 +2,7 @@
 
 This folder collects what can explain the ups and downs of German cinema tickets 2001-2025 and, as a side question, the
 ticket price. All numbers (tickets, price) come only from the FFA (`Das Kinojahr`). The ticket numbers are in the original
-table `q3_ffa_tickets.csv`; they are not repeated here. The files in this folder add **reasons and context**, and are joined to
+table `q3_ffa_tickets.csv`; they are not repeated here. The timeline files add **reasons and context**, and are joined to
 the original tables on `year`.
 
 FFA figures: FFA permission of 2026-10-27 (Das Kinojahr 2000-2025, figures may be used, cite the source). Citation form:
@@ -13,8 +13,8 @@ Filmförderungsanstalt (FFA), Das Kinojahr <year>, p. x. Page numbers are the pr
 
 | File | Rows | Content |
 |---|---|---|
-| `timeline_context.csv` | 118 | Every clue for a change: the FFA reason per year and metric (50 rows) and external events (68 rows) |
-| `price_ffa.csv` | 25 | FFA average ticket price per year and its source |
+| `data/processed/timeline_context.csv` | 118 | Every clue for a change: the FFA reason per year and metric (50 rows) and external events (68 rows) |
+| `data/processed/price_ffa.csv` | 25 | FFA average ticket price per year and its source |
 | `join_example.py` | | Builds one wide table per year from Q3, Q6, `price_ffa.csv` and the context file |
 | `verification_log.md` | | German verbatim FFA quotes with English translations for the rows checked so far |
 
