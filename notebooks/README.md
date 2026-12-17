@@ -12,7 +12,7 @@ Jupyter notebooks for the project. Every source has its own folder. The cleaning
 | 4 · Sub-questions | One notebook per sub-question: table with `groupby()`, one sentence with a number, one chart | `combined/` |
 | 5 · Main notebook | All sub-questions, tests and the answer to the main question in one notebook | `main_analysis.ipynb` (later) |
 
-> **Current status (17.12.2026):** Steps 1 and 2 are done for Q1, Q2, Q3, Q6, Q9 and the timeline. Step 3: the join is done (`combined_dataset.csv`, 25 × 12), the profile is in progress. Sub-questions 1 and 3 are in review.
+> **Current status (17.12.2026):** Steps 1 and 2 are done for Q1, Q2, Q3, Q6, Q9 and the timeline. Step 3: the join is done (`combined_dataset.csv`, 25 × 12), the profile is done. Sub-questions 1 and 3 are in review.
 
 ## Folders
 
