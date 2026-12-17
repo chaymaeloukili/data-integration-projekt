@@ -1,3 +1,24 @@
+# Contributions
+
+Who did what in this project. Each person fills in her own table, in chronological order.
+Details are in the pull requests and in the Git history.
+
+
+## Ülkü Arslan
+
+| # | What | Where |
+|---|---|---|
+
+## Hafssa Zainou
+
+| # | What | Where |
+|---|---|---|
+
+## Aqsa Shaikh
+
+| # | What | Where |
+|---|---|---|
+
 ## Chaymae Loukili
 
 | # | What | Where |
