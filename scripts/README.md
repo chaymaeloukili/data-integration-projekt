@@ -11,7 +11,9 @@ Run every script from the main folder of the repository, for example `python scr
 | `q6_clean.py` | Cleans the Destatis population, keeps 2001–2025 | `data/raw/destatis/12411-0001_de.csv` | `q6_destatis_population.csv` | 9 |
 | `timeline_check.py` | Checks the timeline files (does not change them) | `timeline_context.csv`, `price_ffa.csv` | – | 14 |
 | `combined_dataset.py` | Joins Q3, Q6, the FFA price and the timeline on `year` (`validate="one_to_one"`, `indicator=True`) and prints the match rate of each join | `q3_ffa_tickets.csv`, `q6_destatis_population.csv`, `price_ffa.csv`, `timeline_context.csv` | `combined_dataset.csv` | 7 |
+| `build_dataset.py` | Pipeline: runs all cleaning scripts and the timeline check one after another, stops if one fails | all files above | all files in `data/processed/` | – |
+| `check_outputs.py` | Checks all 7 files in `data/processed/`: file exists, column `year`, `year` is a whole number, rows × columns, all years, duplicates; counts missing values | `data/processed/` | – | 7 checks per file |
 
 Every rule is an `assert`: if a rule fails, the script stops with a message.
 
-**Later:** `build_dataset.py` (pipeline: runs all cleaning scripts and builds the combined dataset) and `check_outputs.py` (checks all files in `data/processed/`).
+**Run everything:** `python scripts/build_dataset.py` rebuilds `data/processed/` from `data/raw/`. Next steps: the join (`combined_dataset.py`) and `check_outputs.py` will be added as the last steps of the pipeline.
