@@ -1,0 +1,25 @@
+## Chaymae Loukili
+
+| # | What | Where |
+|---|---|---|
+| 1 | Chose the topic | README.md |
+| 2 | Set up the repository, MIT licence, team rules and AI_USAGE.md with a table for each person | README.md, LICENSE, AI_USAGE.md, #1 |
+| 3 | Searched the sources and checked their licences, made the source table | docs/sources/README.md, docs/sources/sources.csv |
+| 4 | Wrote to the FFA, got permission and an extra file (Q8) | docs/sources/ffa_permission.md |
+| 5 | Planned the project structure (raw and processed data, docs, team folders), decided what may be uploaded | team/, docs/, data/ |
+| 6 | Transferred the FFA numbers from the PDFs into 8 CSV files, added the 2 Destatis files | data/raw/ffa/, data/raw/destatis/ |
+| 7 | Revised the project scope and the research questions | README.md |
+| 8 | Wrote AGENTS.md together with Aqsa | AGENTS.md, #16 |
+| 9 | Explored Q3 (tickets): observations, questions, ideas for the analysis and hypotheses | notebooks/q3_ffa_tickets/01_explore.ipynb |
+| 10 | Suggested the timeline after exploring the ticket data (built by Aqsa and Hafssa) | docs/meetings/ (14.11.2026) |
+| 11 | Cleaned Q3 and added validation rules | notebooks/q3_ffa_tickets/, scripts/q3_clean.py, #23, #26 |
+| 12 | Led the meetings and wrote the protocol of 14.11.2026 | docs/meetings/ |
+| 13 | Reviewed the cleaning and documentation of the others and asked for fixes | Pull requests, e.g. #43, #44, #53 |
+| 14 | Q3 cleaning log, 7th rule and a failing rule test | #41 |
+| 15 | Sub-question 1: cinema visits per person, chart | #39 |
+| 16 | Completed all folder READMEs and indexes, wrote the contributing guide and the pull request template | CONTRIBUTING.md, .github/, #55 |
+| 17 | Check script for all processed files | scripts/check_outputs.py, #57 |
+| 18 | Pipeline that rebuilds all processed files | scripts/build_dataset.py, #59 |
+| 19 | requirements.txt and .gitignore | #62 |
+| 20 | Collected the five World Café pitches and made one guide with the numbers checked against the repository | shared with the team (PDF) |
+| 21 | Coordination: regular check-ins and status updates, split the tasks, checked the work of the others and pointed out what had to be improved, planned the tasks and deadlines, merged pull requests | Pull requests, issues, group chat |
