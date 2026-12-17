@@ -34,6 +34,8 @@ AI tools were used as support in this project. The topic, the research, the choi
 | 15.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Combined the data dictionaries provided by the team and drafted the dataset documentation for the main README. Compared the documented column names with the actual CSV headers. | Collected the information from the team, inspected the repository files and scripts, reviewed the documentation and added it to the repository. |
 | 16.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Helped verify the updated validation rule count, revise the Q6 documentation and prepare Pitch B. | Counted the assert statements, inspected the updated Q6 script and updated the README and data dictionary. |
 | 16.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Assisted with updating the main README, documenting Q1, verifying source permissions and organising validation rules. | Checked the source documentation, counted validation rules, verified file paths and updated both README files. |
+| 16.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Generated Python code for merging Q1 and Q2, validating the joined dataset, analysing age groups and ticket prices, creating diagrams and interpreting the results. | Created the notebook, executed the code, checked the join results, reviewed the diagrams and added the interpretation to the notebook. |
+| 16.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Assisted with peer review of UF1 and improved the UF3 analysis using groupby, pivot_table and chart adjustments. | Reviewed the UF1 notebook, modified the UF3 code, executed the notebook and checked the results and visualisations. |
 
 ## Hafssa Zainou
 
