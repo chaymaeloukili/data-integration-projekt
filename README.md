@@ -226,6 +226,10 @@ and consistency between related columns.
 
 Timeline-specific checks are not included in this count.
 
+## Combined dataset
+
+[`data/processed/combined_dataset.csv`](data/processed/combined_dataset.csv): Q3 (tickets), Q6 (population), the FFA ticket price and the timeline joined on `year`. 25 rows × 12 columns, 2001–2025, one row per year, match rate 25 of 25 years. Rebuild: `python scripts/combined_dataset.py`. Details and match rate: [`notebooks/combined/`](notebooks/combined/README.md).
+
 ## Plan
 
 | Until | Step | Milestone |

@@ -17,6 +17,7 @@ The common integration key is `year`.
 | Q9 – Wikipedia Top Films | 2001–2025 | 25 | 4 | One row per year |
 | Timeline Context | 2001–2025 | 118 | 12 | One row per clue |
 | FFA Ticket Prices | 2001–2025 | 25 | 3 | One row per year |
+| Combined dataset | 2001–2025 | 25 | 12 | One row per year |
 
 ## Combined Data Dictionary
 
@@ -213,3 +214,22 @@ Timeline-specific validation rules are not included.
 
 See [Sources and Licences](sources/README.md)
 and [Timeline Documentation](sources/timeline/README.md).
+
+## Combined dataset (`combined_dataset.csv`)
+
+25 rows × 12 columns, 2001–2025, one row per year. Created by `scripts/combined_dataset.py`.
+
+| Column | Data type | Unit | Description | Source |
+|---|---|---|---|---|
+| year | int64 | Year | Calendar year; join key | all |
+| tickets_total_million | float64 | Million tickets | Cinema tickets sold in Germany | Q3 |
+| population | int64 | Persons | Population of Germany on 31 December | Q6 |
+| tickets_per_capita | float64 | Tickets per person | `tickets_total_million × 1,000,000 / population`, rounded to 3 decimals | Q3 + Q6 |
+| price_eur_ffa | float64 | EUR | Average cinema ticket price according to the FFA | price_ffa.csv |
+| price_ffa_source | object | – | Booklet and page of the price | price_ffa.csv |
+| ffa_reason | object | – | The FFA explanation for the change in tickets that year | timeline |
+| ffa_reason_type | object | – | How the reason is linked: `stated_by_source`, `observation`, … | timeline |
+| ffa_citation | object | – | FFA permission and citation (booklet, page) | timeline |
+| ffa_note | object | – | How the reason was checked, own calculations | timeline |
+| n_clues | int64 | Count | Number of clues for the ticket change that year (without `background` rows) | timeline |
+| n_stated_by_source | int64 | Count | Clues where a source names the reason itself | timeline |
