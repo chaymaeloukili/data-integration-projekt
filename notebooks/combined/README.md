@@ -8,7 +8,7 @@ This folder brings the cleaned sources together. Every cleaned file has one row 
 |---|---|---|---|
 | 3 · Combine | Join the cleaned files on `year` with `merge(..., validate="one_to_one", indicator=True)`, check the match rate and save the combined dataset to `data/processed/` | Hafssa | done (#60) |
 | 3 · Profile | Describe the combined dataset: what one row is, rows × columns, years, data types, missing values per column and why, `describe()` | Aqsa | done (#60) |
-| 4 · Sub-questions | One notebook per sub-question: table with `groupby()` or `pivot_table()`, one sentence with a number, one chart | everyone | UF 1 and UF 3 in review |
+| 4 · Sub-questions | One notebook per sub-question: table with `groupby()` or `pivot_table()`, one sentence with a number, one chart | everyone | UF 1 and UF 3 in review, UF 5 in review (#71) |
 
 ## Input
 
@@ -26,6 +26,7 @@ All cleaned files in [`data/processed/`](../../data/processed/README.md). Data d
 |---|---|
 | `combined_dataset.ipynb` | Shows each step of the join: key, timeline turned into one row per year, match rate, what had to be aligned, checks, one rule failing on purpose, profile |
 | [`scripts/combined_dataset.py`](../../scripts/combined_dataset.py) | The join as a script, so the pipeline can run it again |
+| `uf5_streaming_launch.ipynb` | UF 5: cinema visits per person before and after the streaming launch (2014), with chart `uf5_streaming_launch.png` |
 
 ## Data
 
