@@ -22,6 +22,7 @@ AI tools were used as support in this project. The topic, the research, the choi
 | 13.–16.12.2026 | Claude Opus 5.5 | Put my plan into a PDF, a meeting agenda and a checklist with a timeline | Decided all tasks, deadlines, meetings and the task split myself, organised the team |
 | 14.–16.12.2026 | Claude Opus 5.5 | Ran the scripts of the open pull requests on a copy and counted files, rows and assert rules | Reviewed PR #28, #33 and #35 myself, wrote the review comments, asked the team for missing parts |
 | 16.12.2026 | Claude Opus 5.5 | Gave example code for joining Q3 and Q6 and for the chart of UF 1 | Ran and checked every cell and number myself, chose the result sentence and the hypothesis |
+| 24.12.2026 | Claude Opus 5.5 | Suggested the hypothesis test code for UF1 (Mann-Whitney U, effect size, Welch t-test) and explained the results | Ran and checked the test, compared the numbers with the data, added the result and limits to the notebook |
 
 ## Ülkü Arslan
 

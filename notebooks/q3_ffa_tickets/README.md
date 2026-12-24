@@ -30,7 +30,8 @@ Main time series of the project: cinema tickets in Germany per year, 2001–2025
 | 2 | [`scripts/q3_clean.py`](../../scripts/q3_clean.py) | Same cleaning steps as a script | done |
 | 3 | [`scripts/q3_clean.py`](../../scripts/q3_clean.py) | Added validation rules (assert) before saving. The script stops if a rule fails ([PR #23](https://github.com/chaymaeloukili/data-integration-projekt/pull/23)) | done |
 | 4 | [`scripts/q3_clean.py`](../../scripts/q3_clean.py), `02_clean.ipynb` | Added a cleaning log with the number of rows after every step, a 7th rule that compares two columns, and a test in the notebook that shows a rule can fail ([PR #41](https://github.com/chaymaeloukili/data-integration-projekt/pull/41)) | done |
-| 5 | `03_uf1_tickets_per_person.ipynb` | Sub-question 1: joined Q3 and Q6 on `year` and calculated tickets per person, with a chart ([PR #39](https://github.com/chaymaeloukili/data-integration-projekt/pull/39)) | in review |
+| 5 | `03_uf1_tickets_per_person.ipynb` | Sub-question 1: joined Q3 and Q6 on `year` and calculated tickets per person, with a chart ([PR #39](https://github.com/chaymaeloukili/data-integration-projekt/pull/39)) | done |
+| 6 | `03_uf1_tickets_per_person.ipynb` | Hypothesis test: 2014–2019 vs. 2022–2025 with the Mann-Whitney U test and effect size, Welch t-test for comparison (issue #77) | in review |
 
 ## Validation
 
