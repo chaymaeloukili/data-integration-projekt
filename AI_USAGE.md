@@ -23,6 +23,7 @@ AI tools were used as support in this project. The topic, the research, the choi
 | 14.–16.12.2026 | Claude Opus 5.5 | Ran the scripts of the open pull requests on a copy and counted files, rows and assert rules | Reviewed PR #28, #33 and #35 myself, wrote the review comments, asked the team for missing parts |
 | 16.12.2026 | Claude Opus 5.5 | Gave example code for joining Q3 and Q6 and for the chart of UF 1 | Ran and checked every cell and number myself, chose the result sentence and the hypothesis |
 | 24.12.2026 | Claude Opus 5.5 | Suggested the hypothesis test code for UF1 (Mann-Whitney U, effect size, Welch t-test) and explained the results | Ran and checked the test, compared the numbers with the data, added the result and limits to the notebook |
+| 25.12.2026 | Claude Opus 5.5 | Explained how to check mathematically whether attendance is back to the old trend (sensitivity check with two trend periods) and suggested the code | My question from the exploration phase: is attendance back to normal or permanently lower? Added the check to UF1, ran and checked the results myself |
 
 ## Ülkü Arslan
 
