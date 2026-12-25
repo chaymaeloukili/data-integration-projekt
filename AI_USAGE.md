@@ -36,6 +36,7 @@ AI tools were used as support in this project. The topic, the research, the choi
 | 16.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Assisted with updating the main README, documenting Q1, verifying source permissions and organising validation rules. | Checked the source documentation, counted validation rules, verified file paths and updated both README files. |
 | 16.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Generated Python code for merging Q1 and Q2, validating the joined dataset, analysing age groups and ticket prices, creating diagrams and interpreting the results. | Created the notebook, executed the code, checked the join results, reviewed the diagrams and added the interpretation to the notebook. |
 | 16.12.2026 | ChatGPT (GPT-6.2, OpenAI) | Assisted with peer review of UF1 and improved the UF3 analysis using groupby, pivot_table and chart adjustments. | Reviewed the UF1 notebook, modified the UF3 code, executed the notebook and checked the results and visualisations. |
+| 22.–25.12.2026 | ChatGPT (GPT-6, OpenAI) | Explained the project deadlines and Git workflow, suggested the World Café Markdown template based on the project plan and guided the pull request process. | Created issue #74, added the template to world-cafe.md, executed the Git commands, opened PR #75, requested a review, and merged the approved pull request. |
 
 ## Hafssa Zainou
 
