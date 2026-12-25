@@ -6,7 +6,7 @@
 |---|---|---|---|
 | Ülkü | | | |
 | Chaymae | | | |
-| Aqsa | B. Web scraping | C. Cleaning and validation  | D. Integration |
+| Aqsa | B · Web scraping | C · Cleaning and validation | D · Integration |
 | Hafssa | | | |
 
 ## Table A · Sources and licences
