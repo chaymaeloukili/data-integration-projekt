@@ -26,6 +26,8 @@ All cleaned files in [`data/processed/`](../../data/processed/README.md). Data d
 |---|---|
 | `combined_dataset.ipynb` | Shows each step of the join: key, timeline turned into one row per year, match rate, what had to be aligned, checks, one rule failing on purpose, profile |
 | [`scripts/combined_dataset.py`](../../scripts/combined_dataset.py) | The join as a script, so the pipeline can run it again |
+| `forecast_2026.ipynb` | Forecast of visits per person and tickets for 2026 with two linear models (trend 2001–2019 and recovery 2022–2025) and a 95 % range |
+| `forecast_2026.png` | Chart: real visits per person, both model lines and the forecast for 2026 with error bars |
 
 ## Data
 

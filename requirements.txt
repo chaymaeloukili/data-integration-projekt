@@ -7,3 +7,4 @@ requests>=2.31       # download the Wikipedia page (Q9)
 beautifulsoup4>=4.12 # read the HTML page (Q9)
 lxml>=5.0            # needed by pandas.read_html (Q9)
 jupyter              # run the notebooks
+statsmodels>=0.14    # regression models and forecasts
