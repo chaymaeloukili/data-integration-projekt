@@ -17,7 +17,7 @@ We look at how cinema visits in Germany have changed since 2001: the rise of str
 | 1 | How did cinema attendance per person change from 2001 to 2025, and where are the breaks in the trend (e.g. 2014, 2020)? | Q3, Q6, timeline |
 | 2 | Is streaming replacing cinemas, or are both growing side by side? How did spending on cinema and streaming change from 2003 to 2025? | Q2 |
 | 3 | Who is returning to cinemas after the pandemic? How did age groups and ticket prices change from 2021 to 2025? | Q2, Q1 |
-| 4 | Which films and genres are particularly successful in Germany, and has this changed over the years? | Q1 (Top 10), Letterboxd/Wikidata |
+| 4 | Which films and genres are particularly successful in Germany, and has this changed over the years? | Q1 (Top 10), Q9 (Wikipedia top films) |
 | 5 | How did cinema attendance change before and after the launch of Netflix and Amazon Prime Video in Germany (2014)? The COVID-19 years are excluded. | Q3, Q6 |
 
 ## Data sources

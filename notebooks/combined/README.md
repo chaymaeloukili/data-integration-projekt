@@ -8,7 +8,7 @@ This folder brings the cleaned sources together. Every cleaned file has one row 
 |---|---|---|---|
 | 3 · Combine | Join the cleaned files on `year` with `merge(..., validate="one_to_one", indicator=True)`, check the match rate and save the combined dataset to `data/processed/` | Hafssa | done (#60) |
 | 3 · Profile | Describe the combined dataset: what one row is, rows × columns, years, data types, missing values per column and why, `describe()` | Aqsa | done (#60) |
-| 4 · Sub-questions | One notebook per sub-question: table with `groupby()` or `pivot_table()`, one sentence with a number, one chart | everyone | UF 1 and UF 3 in review |
+| 4 · Sub-questions | One notebook per sub-question: table with `groupby()` or `pivot_table()`, one sentence with a number, one chart | everyone | UF 1 and UF 3 done, UF 4 in review |
 
 ## Input
 
@@ -26,6 +26,9 @@ All cleaned files in [`data/processed/`](../../data/processed/README.md). Data d
 |---|---|
 | `combined_dataset.ipynb` | Shows each step of the join: key, timeline turned into one row per year, match rate, what had to be aligned, checks, one rule failing on purpose, profile |
 | [`scripts/combined_dataset.py`](../../scripts/combined_dataset.py) | The join as a script, so the pipeline can run it again |
+| `uf4_blockbuster_years.ipynb` | UF 4: joins visits per person with the Wikipedia top films, compares top film years with other years (deviation from the 2001–2019 trend, check with neighbouring years) |
+| `uf4_blockbuster_years.png` | Chart: deviation from the trend per year, 2001–2019 |
+| `uf4_visits_2001_2025.png` | Chart: visits per person 2001–2025 with trend, top film years and COVID years |
 
 ## Data
 
