@@ -22,6 +22,7 @@ AI tools were used as support in this project. The topic, the research, the choi
 | 13.–16.12.2026 | Claude Opus 5.5 | Put my plan into a PDF, a meeting agenda and a checklist with a timeline | Decided all tasks, deadlines, meetings and the task split myself, organised the team |
 | 14.–16.12.2026 | Claude Opus 5.5 | Ran the scripts of the open pull requests on a copy and counted files, rows and assert rules | Reviewed PR #28, #33 and #35 myself, wrote the review comments, asked the team for missing parts |
 | 16.12.2026 | Claude Opus 5.5 | Gave example code for joining Q3 and Q6 and for the chart of UF 1 | Ran and checked every cell and number myself, chose the result sentence and the hypothesis |
+| 25.12.2026 | Claude Opus 5.5 | Helped to turn the World Café notes of tables D and E (shared notes on Sciebo and my own notes) into short points in simple English | Gave Claude the notes, picked the points about our project, corrected outdated numbers and added my own observation about the forecast |
 
 ## Ülkü Arslan
 
