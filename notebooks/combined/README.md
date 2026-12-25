@@ -32,14 +32,14 @@ All cleaned files in [`data/processed/`](../../data/processed/README.md). Data d
 
 | | File | Content |
 |---|---|---|
-| Input | `data/processed/`: `q3_ffa_tickets.csv`, `q6_destatis_population.csv`, `price_ffa.csv`, `timeline_context.csv` | 25, 25, 25 and 118 rows |
-| Output | `data/processed/combined_dataset.csv` | 25 rows × 12 columns, 2001–2025, one row per year |
+| Input | `data/processed/`: `q3_ffa_tickets.csv`, `q6_destatis_population.csv`, `price_ffa.csv`, `timeline_context.csv`, `q9_wikipedia_top_films_clean.csv` | 25, 25, 25, 118 and 25 rows |
+| Output | `data/processed/combined_dataset.csv` | 25 rows × 14 columns, 2001–2025, one row per year |
 
-Columns: `year`, `tickets_total_million`, `population`, `tickets_per_capita`, `price_eur_ffa`, `price_ffa_source`, `ffa_reason`, `ffa_reason_type`, `ffa_citation`, `ffa_note`, `n_clues`, `n_stated_by_source`
+Columns: `year`, `tickets_total_million`, `population`, `tickets_per_capita`, `price_eur_ffa`, `price_ffa_source`, `ffa_reason`, `ffa_reason_type`, `ffa_citation`, `ffa_note`, `n_clues`, `n_stated_by_source`, `top_films_released`, `top_films_titles`
 
 ## Match rate
 
-All four joins match 25 of 25 years, no year is left over on either side.
+All five joins match 25 of 25 years, no year is left over on either side.
 
 | Join | Both | Only left | Only right |
 |---|---|---|---|
@@ -47,6 +47,7 @@ All four joins match 25 of 25 years, no year is left over on either side.
 | + FFA price | 25 | 0 | 0 |
 | + FFA reason (timeline) | 25 | 0 | 0 |
 | + number of clues (timeline) | 25 | 0 | 0 |
+| + Q9 top films (Wikipedia) | 25 | 0 | 0 |
 
 ## What had to be aligned
 
@@ -57,7 +58,7 @@ All four joins match 25 of 25 years, no year is left over on either side.
 
 ## Validation
 
-7 rules in `scripts/combined_dataset.py`: expected columns, 25 years, unique year, all years 2001–2025, no missing values in the number columns, an FFA reason for every year, tickets per person between 0.3 and 3. The notebook adds the year 2025 a second time to a copy, and the rules stop it ("expected 25 years").
+11 rules in `scripts/combined_dataset.py`: expected columns, 25 years, unique year, all years 2001–2025, no missing values in the number columns, an FFA reason for every year, tickets per person between 0.3 and 3, and for Q9: no negative number of top films, 12 top films in total, no titles in years without a top film, titles in every top-film year. The notebook adds the year 2025 a second time to a copy, and the rules stop it ("expected 25 years").
 
 ## How to run
 
@@ -71,4 +72,5 @@ Or open `combined_dataset.ipynb` and run all cells.
 
 - Census corrections in 2011 and 2022 change the population, not the tickets: tickets per person rise slightly in 2011 only because of the lower population count.
 - The timeline gives clues, not proof of causes. Only `ffa_reason_type == "stated_by_source"` means the FFA names the reason itself.
-- Q1 (2021–2025), Q2 (2003–2025) and Q9 are not joined yet; they will be added as a left join after the World Café, missing years stay empty, not 0.
+- Q1 (2021–2025) and Q2 (2003–2025) are not joined yet; whether they are added is decided after the World Café. If they are added, missing years stay empty, not 0.
+- Q9: only the number of top films and their titles per year are joined. The all-time admissions are left out, because they count visits over all years, not in one year.
