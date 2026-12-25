@@ -26,6 +26,7 @@ AI tools were used as support in this project. The topic, the research, the choi
 | 17.12.2026 | Claude Opus 5.5 | Checked which READMEs and indexes were missing or wrong, drafted the README texts, the contributing guide and the pull request template | Decided what to change, made all changes, ran and checked everything, opened issue #54 and PR #55 myself |
 | 17.12.2026 | Claude Opus 5.5 | Suggested the checks for check_outputs.py and the steps for build_dataset.py, drafted requirements.txt and .gitignore, tested them on a copy, showed how to solve the merge conflict in #59 | Wrote and ran the scripts, tested that a wrong value and a missing script make them stop, opened issues #56, #58, #61 and PRs #57, #59, #62, solved the conflict myself |
 | 17.12.2026 | Claude Opus 5.5 | Checked the World Café pitches against the repository and made a guide with all five pitches, counted the lines per person, drafted CONTRIBUTIONS.md from the Git history, planned the Q9 join with 4 rules and the doc changes and tested them on a copy | Wrote pitch A, collected the pitches, decided what goes into the guide and CONTRIBUTIONS.md, made the Q9 join and the doc changes, ran the error test, reviewed and merged #43, #53, #63, #65 and #68 myself |
+| 25.12.2026 | Claude Opus 5.5 | Wrote the pytest code for the rules of the combined dataset on my request | Asked for tests of the rules I wrote in the join (#70), ran the tests in the terminal myself (7 passed), checked the result and added the README |
 
 ## Ülkü Arslan
 
