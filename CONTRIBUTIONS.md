@@ -26,6 +26,7 @@ Details are in the pull requests and in the Git history.
 | 16 | Prepared the World Café pitch on data cleaning and validation | Shared Google Drive |
 | 17 | Reviewed the project contributions document | #66 |
 | 18 | Resolved the AI_USAGE.md merge conflict in the UF3 branch | #43 |
+| 19 | Created the World Café documentation template with sections for all five tables, participant rotations, Harvest and Next steps | world-cafe.md, #74, PR #75 |
 
 ## Hafssa Zainou
 
