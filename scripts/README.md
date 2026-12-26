@@ -13,6 +13,7 @@ Run every script from the main folder of the repository, for example `python scr
 | `combined_dataset.py` | Joins Q3, Q6, the FFA price and the timeline on `year` (`validate="one_to_one"`, `indicator=True`) and prints the match rate of each join | `q3_ffa_tickets.csv`, `q6_destatis_population.csv`, `price_ffa.csv`, `timeline_context.csv` | `combined_dataset.csv` | 7 |
 | `build_dataset.py` | Pipeline: runs all cleaning scripts and the timeline check one after another, stops if one fails | all files above | all files in `data/processed/` | – |
 | `check_outputs.py` | Checks all 7 files in `data/processed/`: file exists, column `year`, `year` is a whole number, rows × columns, all years, duplicates; counts missing values | `data/processed/` | – | 7 checks per file |
+| `data_quality_report.py` | Generates a Markdown data quality report with row and column counts, data types, missing values per column and year ranges for all processed CSV files | `data/processed/*.csv` | `docs/data_quality_report.md` | – (descriptive report) |
 
 Every rule is an `assert`: if a rule fails, the script stops with a message.
 
