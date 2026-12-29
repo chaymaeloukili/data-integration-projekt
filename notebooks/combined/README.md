@@ -27,6 +27,7 @@ All cleaned files in [`data/processed/`](../../data/processed/README.md). Data d
 | `combined_dataset.ipynb` | Shows each step of the join: key, timeline turned into one row per year, match rate, what had to be aligned, checks, one rule failing on purpose, profile |
 | [`scripts/combined_dataset.py`](../../scripts/combined_dataset.py) | The join as a script, so the pipeline can run it again |
 | `uf5_streaming_launch.ipynb` | UF 5: cinema visits per person before and after the streaming launch (2014), with chart `uf5_streaming_launch.png` |
+| `main_analysis.ipynb` | Main analysis notebook with introduction, data overview, UF1–UF5 placeholders, results table, 2026 forecast, answer to the main research question, limitations and conclusion. Structure prepared for final integration by 15 January 2027. |
 
 ## Data
 
