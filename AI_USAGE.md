@@ -27,6 +27,7 @@ AI tools were used as support in this project. The topic, the research, the choi
 | 17.12.2026 | Claude Opus 5.5 | Suggested the checks for check_outputs.py and the steps for build_dataset.py, drafted requirements.txt and .gitignore, tested them on a copy, showed how to solve the merge conflict in #59 | Wrote and ran the scripts, tested that a wrong value and a missing script make them stop, opened issues #56, #58, #61 and PRs #57, #59, #62, solved the conflict myself |
 | 17.12.2026 | Claude Opus 5.5 | Checked the World Café pitches against the repository and made a guide with all five pitches, counted the lines per person, drafted CONTRIBUTIONS.md from the Git history, planned the Q9 join with 4 rules and the doc changes and tested them on a copy | Wrote pitch A, collected the pitches, decided what goes into the guide and CONTRIBUTIONS.md, made the Q9 join and the doc changes, ran the error test, reviewed and merged #43, #53, #63, #65 and #68 myself |
 | 19.–24.12.2026 | Claude Opus 5.5 | Gave example code for the UF4 notebook (join, trend, neighbour check, two charts) and short explanations under each cell | Ran and checked every cell and number myself, decided to show 2001–2025 in a second chart, wrote my own notes to understand the code |
+| 29.12.2026 | Claude Opus 5.5 | Showed how to solve the merge conflicts in #76 and recalculated the neighbour check without 2019 | Solved the conflicts myself, made the changes the reviewers asked for (neighbour check without 2019, new UF4 question in the README), ran and checked the notebook |
 
 ## Ülkü Arslan
 
