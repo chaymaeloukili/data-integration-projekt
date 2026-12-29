@@ -17,7 +17,7 @@ The common integration key is `year`.
 | Q9 – Wikipedia Top Films | 2001–2025 | 25 | 4 | One row per year |
 | Timeline Context | 2001–2025 | 118 | 12 | One row per clue |
 | FFA Ticket Prices | 2001–2025 | 25 | 3 | One row per year |
-| Combined dataset | 2001–2025 | 25 | 12 | One row per year |
+| Combined dataset | 2001–2025 | 25 | 14 | One row per year |
 
 ## Combined Data Dictionary
 
@@ -217,7 +217,7 @@ and [Timeline Documentation](sources/timeline/README.md).
 
 ## Combined dataset (`combined_dataset.csv`)
 
-25 rows × 12 columns, 2001–2025, one row per year. Created by `scripts/combined_dataset.py`.
+25 rows × 14 columns, 2001–2025, one row per year. Created by `scripts/combined_dataset.py`.
 
 | Column | Data type | Unit | Description | Source |
 |---|---|---|---|---|
@@ -233,3 +233,5 @@ and [Timeline Documentation](sources/timeline/README.md).
 | ffa_note | object | – | How the reason was checked, own calculations | timeline |
 | n_clues | int64 | Count | Number of clues for the ticket change that year (without `background` rows) | timeline |
 | n_stated_by_source | int64 | Count | Clues where a source names the reason itself | timeline |
+| top_films_released | int64 | Count | Number of films from the German all-time top 30 released in this year. 0 = no such film that year (a real value, not missing) | Q9 |
+| top_films_titles | object | – | Titles of these films, separated by "; ". Empty = no top film that year | Q9 |
