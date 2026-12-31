@@ -2,7 +2,7 @@
 # Run from the main folder: python scripts/build_dataset.py
 #
 # Part 1: run all cleaning scripts and the timeline check, one after another.
-# Part 2 (later): join the cleaned files on year and save the combined dataset.
+# Part 2: join the cleaned files on year, save the combined dataset and check all output files.
 # The Wikipedia scraping (Q9) is not run again: the downloaded page is saved in data/raw/wikipedia/.
 
 import subprocess
@@ -19,6 +19,8 @@ STEPS = [
     'q3_clean.py',
     'q6_clean.py',
     'timeline_check.py',
+    'combined_dataset.py',
+    'check_outputs.py',
 ]
 
 print('Pipeline: rebuild data/processed/ from data/raw/', flush=True)
