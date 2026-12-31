@@ -267,6 +267,7 @@ Validation includes checks for unique years, missing values, expected columns, c
 | `data/raw/` | Original data (never changed) |
 | `data/processed/` | Cleaned and combined data |
 | `scripts/`, `notebooks/` | Code for cleaning and analysis |
+| `tests/` | Automatic tests for the data rules (run with `python -m pytest -v`) |
 | `team/` | Personal work folders |
 
 ## Use of AI
