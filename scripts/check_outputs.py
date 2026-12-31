@@ -18,6 +18,7 @@ EXPECTED = {
     'q9_wikipedia_top_films_clean.csv': (25, 4, 2001, 2025, True),
     'price_ffa.csv': (25, 3, 2001, 2025, True),
     'timeline_context.csv': (118, 12, 2001, 2025, False),
+    'combined_dataset.csv': (25, 14, 2001, 2025, True),
 }
 
 
