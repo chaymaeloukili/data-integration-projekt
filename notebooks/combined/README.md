@@ -30,6 +30,8 @@ All cleaned files in [`data/processed/`](../../data/processed/README.md). Data d
 | `uf4_blockbuster_years.ipynb` | UF 4: joins visits per person with the Wikipedia top films, compares top film years with other years (deviation from the 2001–2019 trend, check with neighbouring years) |
 | `uf4_blockbuster_years.png` | Chart: deviation from the trend per year, 2001–2019 |
 | `uf4_visits_2001_2025.png` | Chart: visits per person 2001–2025 with trend, top film years and COVID years |
+| `forecast_2026.ipynb` | Forecast of visits per person and tickets for 2026 with two linear models (trend 2001–2019 and recovery 2022–2025) and a 95 % range |
+| `forecast_2026.png` | Chart: real visits per person, both model lines and the forecast for 2026 with error bars |
 
 ## Data
 
