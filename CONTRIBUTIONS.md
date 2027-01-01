@@ -28,6 +28,7 @@ Details are in the pull requests and in the Git history.
 | 18 | Resolved the AI_USAGE.md merge conflict in the UF3 branch | #43 |
 | 19 | Created the World Café documentation template with sections for all five tables, participant rotations, Harvest and Next steps | world-cafe.md, #74, PR #75 |
 | 20 | Created an automated data quality report analysing all processed CSV files, including dimensions, data types, missing values and year ranges | scripts/data_quality_report.py, docs/data_quality_report.md, #82, PR #83 |
+| 21 | Created the main analysis notebook structure with introduction, data overview, UF1–UF5 placeholders, results table, 2026 forecast, research question, limitations and conclusion | notebooks/combined/main_analysis.ipynb, #92, PR #93 |
 
 ## Hafssa Zainou
 
