@@ -48,6 +48,8 @@ ps.finish(
 )
 ```
 
+Years on the x-axis are shown as whole numbers (`x_integer=True`). For a scatter plot with decimal values on the x-axis, use `x_integer=False`.
+
 | Colour | Name in the code | Use for |
 |---|---|---|
 | blue `#0173B2` | `ps.COLORS["main"]` | the normal data series |
