@@ -35,6 +35,8 @@ AI tools were used as support in this project. The topic, the research, the choi
 | 25.12.2026 | Claude Opus 5.5 | Explained how to check mathematically whether attendance is back to the old trend (sensitivity check with two trend periods) and suggested the code | My question from the exploration phase: is attendance back to normal or permanently lower? Added the check to UF1, ran and checked the results myself |
 | 29.12.2026 | Claude Opus 5.5 | Showed how to solve the merge conflicts in #76 and recalculated the neighbour check without 2019 | Solved the conflicts myself, made the changes the reviewers asked for (neighbour check without 2019, new UF4 question in the README), ran and checked the notebook |
 | 31.12.2026 | Claude Opus 5.5 | Suggested the code for the UF4 hypothesis test, the regression model and the sensitivity variants and explained the results | Ran and checked every cell and number myself, decided to report honestly that the model result depends on 2022 |
+| 31.12.2026 | Claude Opus 5.5 | Wrote the GitHub Actions workflow and tested it in a fresh environment | Created the workflow file, pushed it, checked that the check is green in the pull request |
+| 02.01.2027 | Claude Opus 5.5 | Explained the difference between one-sided and two-sided p-values after Hafssa's review, drafted my new rows for CONTRIBUTIONS.md | Added the note to the UF4 notebook, checked the rows against my pull requests |
 
 ## Ülkü Arslan
 

@@ -64,3 +64,15 @@ Details are in the pull requests and in the Git history.
 | 19 | requirements.txt and .gitignore | #62 |
 | 20 | Collected the five World Café pitches and made one guide with the numbers checked against the repository | shared with the team (PDF) |
 | 21 | Coordination: regular check-ins and status updates, split the tasks, checked the work of the others and pointed out what had to be improved, planned the tasks and deadlines, merged pull requests | Pull requests, issues, group chat |
+| 22 | Planned the tasks until the presentation: repo guide, plan guide, one guide per person, learning guide, meeting slides, review duty during the holidays | shared with the team (PDF, Drive) |
+| 23 | Added Q9 (Wikipedia top films) to the combined dataset with 4 new rules, fixed the join notebook after the review | scripts/combined_dataset.py, #70 |
+| 24 | Sub-question 4: top film years vs. the trend, check with neighbouring years, two charts | notebooks/combined/uf4_blockbuster_years.ipynb, #76 |
+| 25 | Hypothesis test for UF1 and sensitivity check with two trend periods | notebooks/q3_ffa_tickets/03_uf1_tickets_per_person.ipynb, #78 |
+| 26 | Forecast of cinema visits for 2026 with two models and a 95 % range | notebooks/combined/forecast_2026.ipynb, #80 |
+| 27 | World Café notes for tables D and E | world-cafe.md, #85 |
+| 28 | Pipeline part 2: join and output check added, 7 steps | scripts/build_dataset.py, scripts/check_outputs.py, #86 |
+| 29 | Automatic tests for the rules of the combined dataset | tests/, #88 |
+| 30 | Hypothesis test, regression model and sensitivity variants for UF4 | notebooks/combined/uf4_blockbuster_years.ipynb, #96 |
+| 31 | GitHub Actions: pipeline and tests run on every pull request | .github/workflows/checks.yml, #98 |
+| 32 | Reviewed the pull requests of the others | e.g. #72, #75, #81, #83, #93, #94, #102 |
+| 33 | Solved the merge conflicts of my pull requests and made the changes the reviewers asked for | #76, #78, #80, #85, #86, #88, #96 |
