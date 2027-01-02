@@ -37,6 +37,7 @@ Data dictionary: [`docs/data_dictionary.md`](../../docs/data_dictionary.md)
 | 2 | [`scripts/q2_clean.py`](../../scripts/q2_clean.py) | Same cleaning steps as a script. Run from the main folder: `python scripts/q2_clean.py` | done |
 | 3 | [`scripts/q2_clean.py`](../../scripts/q2_clean.py) | Added 6 validation rules (assert) and a cleaning log (rows after each step: 23 → 5 → 11 → 23, no row lost or duplicated) | done |
 | 3 | `q2_clean.ipynb` | Broke two rules on purpose on a copy of the data (duplicate year, gender not 100): both rules stop with the right message | done |
+| 4 | `uf2_cinema_vs_streaming.ipynb` | Sub-question 2: mean spending on cinema and streaming per period (`groupby`), one sentence with a number, chart `uf2_cinema_vs_streaming.png`| done |
 
 ## Known issues
 
