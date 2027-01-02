@@ -27,7 +27,7 @@ All cleaned files in [`data/processed/`](../../data/processed/README.md). Data d
 | `combined_dataset.ipynb` | Shows each step of the join: key, timeline turned into one row per year, match rate, what had to be aligned, checks, one rule failing on purpose, profile |
 | [`scripts/combined_dataset.py`](../../scripts/combined_dataset.py) | The join as a script, so the pipeline can run it again |
 | `uf5_streaming_launch.ipynb` | UF 5: cinema visits per person before and after the streaming launch (2014), with chart `uf5_streaming_launch.png` |
-| `uf4_blockbuster_years.ipynb` | UF 4: joins visits per person with the Wikipedia top films, compares top film years with other years (deviation from the 2001–2019 trend, check with neighbouring years) |
+| `uf4_blockbuster_years.ipynb` | UF 4: joins visits per person with the Wikipedia top films, compares top film years with other years (deviation from the 2001–2019 trend, check with neighbouring years), Mann-Whitney U test and a regression model with four sensitivity variants |
 | `uf4_blockbuster_years.png` | Chart: deviation from the trend per year, 2001–2019 |
 | `uf4_visits_2001_2025.png` | Chart: visits per person 2001–2025 with trend, top film years and COVID years |
 | `forecast_2026.ipynb` | Forecast of visits per person and tickets for 2026 with two linear models (trend 2001–2019 and recovery 2022–2025) and a 95 % range |

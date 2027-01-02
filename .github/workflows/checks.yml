@@ -1,0 +1,29 @@
+# Runs the pipeline and the tests on every pull request and on every push to main.
+# Result: a green check or a red cross in the pull request.
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the packages
+        run: pip install -r requirements.txt
+
+      - name: Run the pipeline (7 steps)
+        run: python scripts/build_dataset.py
+
+      - name: Run the tests
+        run: python -m pytest -v
