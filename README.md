@@ -268,6 +268,7 @@ Validation includes checks for unique years, missing values, expected columns, c
 | `data/processed/` | Cleaned and combined data |
 | `scripts/`, `notebooks/` | Code for cleaning and analysis |
 | `tests/` | Automatic tests for the data rules (run with `python -m pytest -v`) |
+| `.github/` | Pull request template and GitHub Actions (`workflows/checks.yml` runs the pipeline and the tests on every pull request) |
 | `team/` | Personal work folders |
 
 ## Use of AI
